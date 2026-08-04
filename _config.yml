@@ -24,11 +24,11 @@ title:                 Junyi Li
 # A short description (~150 chars) of the page used for the meta description tag.
 # Can use markdown, but no more than one paragraph (enforced by `>`)
 description:           >
-  Junyi Li at the University of Edinburgh
+  Junyi Li (Duke), NLP and AI engineer and researcher.
 
 # A shorter description for the sidebar.
 tagline:               >
-  University of Edinburgh
+  NLP · LLM · Agent
 
 # A list of keywords for your blog.
 keywords:              [李俊毅, 俊毅, ML, DL]

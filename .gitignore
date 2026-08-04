@@ -4,5 +4,6 @@ _site
 *tar
 .DS_Store
 .sass-cache/
-
+vendor/
+.bundle/
 

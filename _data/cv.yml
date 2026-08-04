@@ -1,7 +1,11 @@
 before-pubs:
   -
-    heading: Appointments
+    heading: 工作经历 / Experience
     items:
+      -
+        title: Product Manager
+        year: 2025.12 &ndash; present
+        detail: TikTok
       -
         title: Ads Algorithm Engineer
         year: 2020.8 &ndash; present
@@ -19,7 +23,7 @@ before-pubs:
         year:  2017.1 &ndash; 2017.9
         detail: 机器之心海外部-Synced (England)
   -
-    heading: Education
+    heading: 教育经历 / Education
     items:
       -
         title: M.S
@@ -29,14 +33,3 @@ before-pubs:
         title: B.S
         year: 2012 - 2016
         detail: Hunan University, College of Computer Science and Electronic Enineering
-  -
-    heading: Personal Material
-    items:
-      -
-        title: 个人简历
-        year: 2018.12
-        detail: <a href="https://github.com/DukeEnglish/DukeEnglish.github.io/tree/master/Resume">个人简历</a>
-      -
-        title: 毕业设计
-        year: 2017.8
-        detail: <a href="https://github.com/DukeEnglish/DukeEnglish.github.io/blob/master/Resume/language-model-gpu.pdf">Language model on GPU</a>

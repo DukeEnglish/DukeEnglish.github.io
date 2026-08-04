@@ -10,6 +10,8 @@ cover: false
 
 I am working on NLP problems now. Feel free to contact me via wechat: 547160794. I am open to make friends with you. :D
 
+[查看我的经历与代表工作 →]({{ '/experience/' | relative_url }})
+
 Natural Language Processing(e.g. Dialogue system, question answering, LLM-based things(like agent) etc.) & its applications in Education and Marketing(Advertising).
 
 Things about **Education**, **Healthcare**, **Economy** and **Marketing** are also interesting to me:). 
@@ -61,4 +63,3 @@ I am currently exploring new applications of NLP, especially those related to LL
   {% endif %}
 {% endfor %}
 </ul>
-
