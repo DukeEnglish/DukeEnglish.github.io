@@ -1,4 +1,4 @@
---
+---
 layout: page
 title:  Publications &amp; blogs
 cover:  false
@@ -18,4 +18,3 @@ order:  1
   </li>
 {% endfor %}
 </ul>
-
