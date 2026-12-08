@@ -33,6 +33,24 @@ button:hover,nav a:hover{background:#234361;color:#8be6ff}
 @media(max-width:700px) {
   :is(#product,#business,#cost) .restored {min-height:52svh;gap:1em;grid-auto-rows:auto}
 }
+
+:is(#code-review,#difference) .restored {
+  min-height: 63svh;
+  align-content: space-around;
+  gap: .5em;
+  border-top: 1px solid #34516a;
+}
+:is(#code-review,#difference) .restored p {
+  border: 0;
+  padding: 0;
+  max-width: 50em;
+  line-height: 1.5;
+  text-wrap: pretty;
+}
+@media(max-width:600px) {
+  :is(#code-review,#difference) .restored {gap:.35em}
+  :is(#code-review,#difference) .restored p {font-size:clamp(14px,2svh,17px)}
+}
 </style><main><section style="--progress:3.85%" id="p1" class="dark" aria-label="从内容生产到分发消费"><article><header>湖大分享　/　李俊毅 <span>01 / 26</span></header><h1>从内容生产到分发消费</h1><div class="layout"><div class="blocks"><div class="block"><h2>AI 时代的产品设计与商业化</h2></div></div></div><button class="read-source" onclick="this.nextElementSibling.showModal()">查看本节原文</button><dialog class="source-dialog"><button onclick="this.parentElement.close()">关闭原文 ×</button><p>从网红开始谈吧，网红是大家很感兴趣的topic，主要诞生在自媒体上，自媒体也是大家很熟悉的东西，包括但不限于：
 
 • 抖音、视频号、快手、小红书、Bilibili、公众号
